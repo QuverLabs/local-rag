@@ -20,8 +20,9 @@ keys, no external vector DB.
   server-only via a self-contained ZIP bundle.
 - **Docker:** Linux x86-64 is supported through the provided image.
   Apple Silicon runs this image through `linux/amd64` emulation.
-- **Python 3.15+**; the project selects Python 3.15.2 by default. Use a Python build
-  that supports SQLite extensions (the macOS system Python does not).
+- **Python 3.15+**; the project selects Python 3.15.3 by default. Use a Python build
+  with SQLite extension support. On Apple Silicon, install it with
+  `brew install python@3.15` if uv cannot download the selected version.
 - **uv** (`brew install uv`).
 - **~1.5 GB** disk (model + DB).
 - **Claude Desktop** installed.
@@ -258,7 +259,9 @@ CI (GitHub Actions) runs the same commands on every push and PR.
   Polish rankings look weak, switch to manual chunking via `memory_add_text`
   with a `passage:` prefix and prepend `query:` in `server.py`.
 - **Extension version must match the DB.** After upgrading `sqlite-memory`
-  on either side, re-ingest or schema drift can make the DB unreadable.
+  on either side, download the new extensions with
+  `uv run python -m setup.download_extensions --force` and rebuild the index with
+  `uv run python ingest.py`. Docker performs both steps on startup.
 
 ## Troubleshooting
 

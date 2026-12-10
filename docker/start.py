@@ -23,8 +23,8 @@ INDEX_FINGERPRINT = DATA_DIR / "memory.db.index.sha256"
 STARTUP_LOCK = DATA_DIR / "memory.db.startup.lock"
 
 ARTIFACT_SHA256 = {
-    "vector": "2fea30220396573f7aaafa23a8675addd0e4a1bc0dce8f31fef6d9c32a4f030e",
-    "memory": "cf3f297108ba9197a719a226a9e0cffd4619701eb08879ab13b09fcc1fc0afd4",
+    "vector": "4d8d434ed3ab16bf6b8f0115441de3794a4858118abb70bec072387d56badfb8",
+    "memory": "f21354133ce3bdc4a09f2d4ebf5ff1efb60811c2cf0b2de02470de184506134f",
     "model": MODEL_SHA256,
 }
 ARTIFACT_VERSIONS = {
