@@ -12,8 +12,8 @@ from setup._archive import extract_from_tar_gz
 from setup._http import stream_download
 from setup._platform import detect, extension_suffix
 
-VECTOR_VERSION = "0.9.95"
-MEMORY_VERSION = "0.9.0"
+VECTOR_VERSION = "1.2.0"
+MEMORY_VERSION = "1.3.6"
 
 VECTOR_ASSETS = {
     ("macos", "arm64"): f"vector-macos-arm64-{VECTOR_VERSION}.tar.gz",
@@ -28,15 +28,15 @@ MEMORY_ASSETS = {
 }
 
 VECTOR_ARCHIVE_SHA256 = {
-    ("macos", "arm64"): "eeece607bc146b665838b3c11b79bcb53aa5a59ec4a7679345ee6f7f142c3d4f",
-    ("windows", "x86_64"): "0588496c30c3bf69edace2b507a967be1daa7332bdcd18c8ba21f9fa6f6df7ae",
-    ("linux", "x86_64"): "69dfe7dcdb9278ce4d8b09b0b31e006040e38d1d55d2af286a20e6f152cda901",
+    ("macos", "arm64"): "8bbd521a2276f2b7d2c63e582981096bebbd817d1b85534cae7fe09ec426861e",
+    ("windows", "x86_64"): "57de71c7068229a12fc67f3d041fd0c31d3cc1472bc65c3900b84ca1b8e36dce",
+    ("linux", "x86_64"): "c83c25788d86422f31939da9438d98ad4cdc14b44ed98cfa27de09e2cc1d34c5",
 }
 
 MEMORY_ARCHIVE_SHA256 = {
-    ("macos", "arm64"): "226f67306f4b6d1992c578ebf289dff13dc960ae799741fd884e809026f70485",
-    ("windows", "x86_64"): "0cb5a7093f69d865edcb9052a19aa3d5a5512d8c6716e313d43f53a43069e5b5",
-    ("linux", "x86_64"): "45a345cd45235ce68a8ebe975be1ed67ec9fec46ad0f2297150f1e2fe65fdd3f",
+    ("macos", "arm64"): "8e3b4b2ee4b401f446d04bf91b61e2ae56039a61fb0a88fae0279f520101e552",
+    ("windows", "x86_64"): "182c47917a6288c291e3c013a754e5132d54ef78b8a650c2d8a3b7449a2f2502",
+    ("linux", "x86_64"): "1aee0743f97286a77b0b88ad9e9f1b31692ba728709b4eea72fbcfaef2179f8a",
 }
 
 VECTOR_URL_TEMPLATE = "https://github.com/sqliteai/sqlite-vector/releases/download/{version}/{asset}"
